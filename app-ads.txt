@@ -41,6 +41,9 @@ xandr.com, 14082, RESELLER
 yieldmo.com, 3591550211052216798, RESELLER, 6a92c77cfc3d2258
 zmaticoo.com, 5135655, RESELLER
 
+#Meta
+facebook.com, 1578730850372127, DIRECT, c3e20eee3f780d68
+
 #Mintegral
 mintegral.com, 74435, DIRECT, 0aeed750c80d6423
 pubnative.net, 1016756, DIRECT, d641df8625486a7b
