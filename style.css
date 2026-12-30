@@ -353,6 +353,7 @@ a { color: var(--cyan); }
   margin: 0 0 4px;
   text-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
 }
+.game-title a { color: inherit; }
 .game-meta {
   grid-column: 2;
   font-family: var(--mono);
@@ -518,10 +519,17 @@ a { color: var(--cyan); }
   margin: 36px 0 12px;
   text-shadow: 0 0 8px rgba(0, 240, 255, 0.35);
 }
+/* Anchor links land below the sticky header. */
+.legal [id] { scroll-margin-top: 84px; }
 .legal strong { color: var(--text); }
-.legal ul { color: var(--text-dim); padding-left: 1.2em; }
+.legal ul,
+.legal ol { color: var(--text-dim); padding-left: 1.2em; }
 .legal li { margin-bottom: 8px; }
 .legal li::marker { color: var(--magenta); }
+.legal table { display: block; overflow-x: auto; border-collapse: collapse; margin: 20px 0; font-size: 0.9rem; }
+.legal th,
+.legal td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; color: var(--text-dim); }
+.legal th { color: var(--text); }
 
 /* ============================================================
    Footer
@@ -547,7 +555,7 @@ a { color: var(--cyan); }
   color: var(--text-faint);
   margin: 0;
 }
-.footer-nav { display: flex; gap: 18px; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 10px 18px; }
 .footer-nav a {
   font-family: var(--mono);
   text-transform: uppercase;
